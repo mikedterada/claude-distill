@@ -1,0 +1,14 @@
+{
+  "distill": {
+    "memory_path": "~/.claude/distill/memory.json",
+    "context_path": "~/.claude/distill/context.md",
+    "transcripts_path": "~/.claude/projects/",
+    "processed_log": "~/.claude/distill/processed.json",
+    "anthropic_model": "claude-sonnet-4-6",
+    "top_k_inject": 10,
+    "categories": {
+      "durable": ["corrections", "confirmations", "preferences", "calibration"],
+      "decaying": ["context", "decisions", "patterns", "domain_knowledge"]
+    }
+  }
+}
